@@ -86,6 +86,6 @@ Built a sports quiz application using React and a third-party REST API, featurin
 
 📧 Email: **[hamadellahotman13@gmail.com](mailto:hamadellahotman13@gmail.com)**
 
-💼 LinkedIn: *(Add your LinkedIn profile link)*
+💼 LinkedIn: www.linkedin.com/in/othmane-hamadellah
 
-💻 GitHub: *(Add your GitHub profile link)*
+💻 GitHub: https://github.com/Hamadellah
