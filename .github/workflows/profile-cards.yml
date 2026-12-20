@@ -1,0 +1,53 @@
+name: Refresh profile cards
+
+on:
+  schedule:
+    - cron: '37 8 * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/profile-cards.yml'
+      - 'profile/config.json'
+      - 'profile/avatar.jpg'
+      - 'profile/*.mjs'
+      - 'package.json'
+      - 'package-lock.json'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: profile-cards-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    if: github.ref_name == github.event.repository.default_branch
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - name: Refresh public snapshot
+        env:
+          GITHUB_TOKEN: ${{ secrets.PROFILE_READ_TOKEN || github.token }}
+        run: |
+          if ! npm run fetch; then
+            echo "::error::Snapshot retained. If the repository token cannot read the profile's GraphQL data, configure PROFILE_READ_TOKEN as described in profile/SETUP.md."
+            exit 1
+          fi
+      - run: npm run render
+      - run: npm test
+      - name: Publish only changed generated files
+        run: |
+          git add README.md profile/data/github.json profile/cards profile/preview.html profile/JETBRAINS-MONO-LICENSE.txt
+          if git diff --cached --quiet; then exit 0; fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'Refresh profile dashboard'
+          git push origin "HEAD:${GITHUB_REF_NAME}"

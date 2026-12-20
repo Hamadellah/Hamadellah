@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="199" height="100" viewBox="0 0 199 100" role="img" aria-labelledby="title desc">
+<title id="title">GitHub</title>
+<desc id="desc">Open GitHub</desc>
+<style>
+@font-face{font-family:'JetBrains Mono';font-weight:400;src:url(data:font/woff2;base64,d09GMgABAAAAAATYABAAAAAACcwAAAR+AAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAGiIbHhxaBmA/U1RBVF4AbBEICocYhVYLJgABNgIkA0gEIAWEPgcgDAcbyAcjEfaDUbpF9o+FeMvJfsaiUqUOqQODPyrauw+e/77Nuq+q4UBXxFa8MypMnCxROaSjwwYiSkRh3fTfVOl/AH/4AfA/9+713TaGhXMBdqKMo96zxqRlY2K0J1BAAcV709ZOGGBg/1Pnk/yHbrC10XnqWyFAGgCg0Ah+BINBSCcTQQCbvdkbqa1v7cKHBZASgAA2BVSjRtY7M0OJOTIA6XJbHOy/JXvFIJmZH5nBB0gIFgC+c7woBMFgqT45Gw+oU1Uf0JKuQWIEpBIU+PFUhX+ouRp4Goek/vf/V9H/yiYHueqDN0CtUW8DDh4EwYcC8tDAKtRBE5MJAeKJoRnJRFjDrnjRCEqyABBAA0osORvU44Cqr5QYyLMAKEDvrBd6vkUfkEMWGoVDHU20EmaYOMmUaLMaaKEdSfwG87jHPOoRN7vWpQleoiApZQL9PsAqIBtEg7QDuwN5AICYOOVOSSQNgV3TVqWlpXtzcjLS/btl2Lk5acaTThqAqJfWMXTq66+LPuaNN8xpr72Gfczr9qmvoo5+zZz2hogthqNffdV4jDLaWLa2lRHjsSUd2zL0RR1g+nbaEVsxirHQ2Ba9dDeGsezYJXXU5lrltPWc9oboQ/SeTpS5bVvpI1FXa68Iynob2w7TZdYds9AFRwuCAD3EaFvSlSF9KlpQjMQbbHW0MQw1jeYVWPagV6dPfVKOecqc9gRHPz769vVuy8frOtbpFpet/urB7QWxqubqgihsVV09ENgRrYqEKquDweqqUEuouga6VdaEIue7399euSM2FEX07UjJ1yURZ1D46zBx94KiC9wTwUJ/u3vpzDUlw/fHnjx04paOuECWp5/c7BJ5++D3F3a3GlV41aW9Jf29hd10/OpL2eivjm0PnEwNRGOYyRetaqkKxOxV4aBhDzWHImewrCLTYHf63/6mdqSgaKC6qmhQP7D2nE1HnBOsb9w/VN8QPIcWf21HI82KvJx45O3I1XJ4Xl7IbarpHJkduCaGcgttpVU1lRdW8pcWV9aFLgw9gW73uWNvda1XH3GZbGhvqau5zL3ssshl77rv1lSUX+iywT+wuDAUi8RCFbXFJZW1Ife7Q8sLbDw5v2Offd38fHfffTpQa0gDvGRnlhPJA7pBbdR+eo4Aqsg6557kQwOZ5b/5tP4S4J2Xb7wUjn/7xZ//KrVR9emPAS8KAIGPb1F9I5Tv1wLB0+a0tREXRqEPohCHflg2RvqM/ajYbSwe+0kAnyFADuf4uN97xmkaBRhO1YjlBx7/s+QIe/MuR5HB8xxNOedyLDYxzvGwJ61sLxtYISGQxq5Gaw8MOZmkjbHfOcsGd352aK4pMTQTH+kdi09MJprHEtVLQ/G55bb5ufnN7thEcmZoqWdsaTk+9iknsCWwfft6syOVONkrOivYXB08PbdW/ImZNfMLhyy9UeugflvocLpaMFbCnc8PL81PjY0knKpkYnJ+adlZt+ffSywsl23dOhFPTCaHt4zMz249odmt7/Ws1556qbEASOTDkjrhbusMAA==) format('woff2')}
+@font-face{font-family:'JetBrains Mono';font-weight:700;src:url(data:font/woff2;base64,d09GMgABAAAAAATAABAAAAAACZwAAARnAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAGiIbHhxaBmA/U1RBVEwAbBEICocUhUYLJgABNgIkA0gEIAWEJgcgDAcbjgfIrgpsOt3BKvRqcNYCsyXO2wv+aJF4+LJZvt89UknT0sKcARiiw4hDA0AItJC6HB1SaMJs4f8f995PxFHp670vcCCiffpC2VkCQ4NC3ULi0rYGiUTIVzFJ0ODNkjbEDGF4iXAYhWmd/cukyfz8Lyz7/++d/vvbYIXrYeBhxtEe9k42p+0FtDzxTWPRB+lEC6jzwQooIG7Q3aRAn/UcvZRAD5BkoSsURegbFAK1XRQhnHOeJwKECqaBQO0YJvjAdvRI40gfkIhrrnKXAfNrqV4wLx55vLkHCASCCkCHSlsSQlGlG9KIFmlhugG4ONkCcRs5zgCJLlc+/IWLzgLwtj2M5ompleSJOGQPILy1ZQ1pv7Qee6AIoSNhG0Tsg/j8/R0jBDz4TGMPYVDYBlkWUgwBBBJEO42QbgDpD5CQsQ2SYBHVG4AGH0myB6uzmxdbpJtGU3x09SDab5j+y4jnrFYygvvrIaYZBA3APsAwiEycBuwAbANAUDJ5pwnOF5zb26fX67ebhtvvbj9Qz2jYpdXXA65w58KX1ZHnrllTFq1apZ67vF64VJqzrCxaEVFHMWflytIqqeRS1blOJTJBHX0WXTk3lxtuZN5UJ8dd9evuW1/dTFiq+rZX+qTVTcmeuW7lMfIullarinjrOuU9VY6pXhCOA2u1FXVNOWDuTA9zGDMIumuomKk/VpWraumKOs0pnLzTVh6hTu9t5cPLVzF3vCwaNWfkhvVfPXry1Q6P5L2cnIHQPe8BrGgw6cyK+g5ss7dhZb15DrciNIr0aByhduSa6fn+yjixoQ2Dd/3M6od9NzHP+HAm/B/b+S9/Hzjdmhtr44s189+99dPpRRtnXGuEgG1uk43Aaf0rP14qpF6Xb9orNVTs9cOlRZQr87X7tALTPe8+LGsw6Uyh0sY2e2uJZ9QTrbfsRTKkw1KEpFiHbHBf/69Urm6xmDWt3XLnWN7Sc8d8Ha1+HtPDv3vO5R7zRdGDUx8zj0nzdh35X3VauHmwca8BvdhctyiOl4+5XiRMoOWjb4DbUzdnnw7ufvbpU8LLE3Evf+/JF05mvfb45OOQivafxHQffH6kNTYblSpEQoc0OhtrnRwBZu5+X+255/l+9G1pP2y0DTfFWtgGuASkw3JjUSEgHVcdsuHzfW/nnfJ/J+efYMPyD18F569f+s+n2D3dnH8R2hII3rUz3TDA/cMjYNxIk27wl/CFk+1ehZslaOq6dFj2BgxcPwmwXqCxpeML7SMuyxKKhbKouhixtUBhFw8o6RhB2XHmUWU/DahlJzZJ2z4qpIKe7VBbxwga1FO/5hAmrlLIWHJnLUsq4vjwRAKh1oWnZahZIrnGXSFX4JgUUq43T60RddKFSAhIiIkXOhBno+qpJjWf3qAfqEua377SVChN6qeoL2YRBbhMpAFeCxfEATWPxTzOUmzUJbFQoZ5kqdsSt8pKoUZIqF00SF/HxmtWyAgHDCs80UchcRWbjgyE7G9i+qmWAA==) format('woff2')}
+text{font-family:'JetBrains Mono',monospace}
+.strong{font-weight:700}
+.square,.portrait,.letter,.flip,.rise,.terminal,.noise,.cursor{transform-box:fill-box;transform-origin:center}
+.noise{opacity:0}
+@media (prefers-reduced-motion:no-preference){
+  .square,.portrait,.letter,.flip,.rise,.terminal,.noise{animation-duration:12s;animation-iteration-count:infinite;animation-timing-function:linear;animation-fill-mode:backwards}
+  .square,.portrait,.letter{animation-name:assemble}
+  .flip{animation-name:flip}
+  .rise{animation-name:rise}
+  .terminal{animation-name:type}
+  .noise{animation-name:scramble}
+  .cursor{animation:blink 1.2s steps(1,end) infinite}
+  .portrait{animation-delay:calc(-.5s + var(--phase,0)*.9s)}
+  .letter,.square,.flip,.rise,.terminal{animation-delay:calc(-.55s + var(--phase,0)*1.5s)}
+  .noise{animation-delay:calc(-.37s + var(--phase,0)*.31s)}
+}
+@keyframes assemble{0%,3%{opacity:0;transform:scale(.35)}17%,87%{opacity:1;transform:none}97%,100%{opacity:0;transform:scale(.5)}}
+@keyframes flip{0%,4%{opacity:0;transform:scaleX(.08)}17%,87%{opacity:1;transform:none}98%,100%{opacity:0;transform:scaleX(.08)}}
+@keyframes rise{0%,4%{opacity:0;transform:translateY(5px)}17%,87%{opacity:1;transform:none}98%,100%{opacity:0;transform:translateY(5px)}}
+@keyframes type{0%,4%{opacity:0;clip-path:inset(0 100% 0 0)}19%,87%{opacity:1;clip-path:inset(0)}98%,100%{opacity:0;clip-path:inset(0 100% 0 0)}}
+@keyframes scramble{0%,22%,94%,100%{opacity:0}5%,9%{opacity:.78}15%{opacity:.30}}
+@keyframes blink{0%,100%{opacity:1}55%{opacity:.18}}
+</style>
+<rect x="0.5" y="0.5" width="198" height="99" rx="18" fill="#FBF3EC" stroke="#EAD3CC"/>
+<rect x="13" y="15" width="37" height="37" rx="8" fill="#F5E4DD" stroke="#EAD3CC"/><g class="flip" style="--phase:0.07"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12" transform="translate(21 23) scale(0.875)" fill="#B4101C"/></g><text x="62" y="38" font-size="17" fill="#1E0B0C" class="strong">GitHub</text><text x="14" y="78" font-size="12" fill="#7A5E5A" letter-spacing=".6">OPEN LINK ↗</text><rect x="171" y="69" width="13" height="13" rx="3" fill="#B4101C" class="square" style="--phase:0.16"/>
+</svg>

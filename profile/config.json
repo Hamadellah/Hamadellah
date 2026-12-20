@@ -1,0 +1,46 @@
+{
+  "login": "Hamadellah",
+  "name": "Othmane Hamadellah",
+  "displayName": "OTHMANE",
+  "location": "Béni Mellal, Morocco",
+  "title": "Full Stack Developer | Digital Infrastructure & Systems Specialist",
+  "credentials": ["Specialized Technician in Digital Infrastructure – Systems and Networks", "CCNA"],
+  "interests": ["Web Development", "Software Engineering", "Networking", "Cloud Computing", "IT Infrastructure"],
+  "bio": "I build secure, responsive web applications with PHP, Laravel and React, from database design and authentication to the interfaces people use.",
+  "portrait": {
+    "file": "avatar.jpg",
+    "source": "https://github.com/Hamadellah/othmaneportfolio/blob/8127c89a02a8e2eebc5036aa5d56139d654dd530/public/portrait.jpg"
+  },
+  "socials": [
+    { "label": "GitHub", "icon": "siGithub", "url": "https://github.com/Hamadellah" },
+    { "label": "LinkedIn", "mark": "in", "url": "https://www.linkedin.com/in/othmane-hamadellah-83924b310" },
+    { "label": "Instagram", "icon": "siInstagram", "url": null },
+    { "label": "Email", "icon": "siGmail", "url": "mailto:hamadellahotman13@gmail.com" }
+  ],
+  "tech": {
+    "Frontend": [["HTML5", "siHtml5"], ["CSS3", "siCss3", "CSS"], ["JavaScript", "siJavascript"], ["React.js", "siReact"], ["Vite", "siVite"], ["Tailwind CSS", "siTailwindcss"]],
+    "Backend": [["PHP", "siPhp"], ["Laravel", "siLaravel"], ["Node.js", "siNodedotjs"], ["REST APIs", null, "API"]],
+    "Databases": [["MySQL", "siMysql"], ["SQL Server", null, "SQL"], ["PostgreSQL", "siPostgresql"]],
+    "Infrastructure": [["Linux", "siLinux"], ["Windows Server", null, "WIN"], ["Cisco Networking", "siCisco"], ["Git & GitHub", "siGit", null, "siGithub"], ["Docker", "siDocker"], ["VMware", "siVmware", "VM"], ["Hyper-V", null, "HV"], ["AWS", null, "AWS"], ["Microsoft Azure", null, "AZ"]]
+  },
+  "additionalSkills": ["MVC architecture, authentication and authorization", "Responsive web design and Bootstrap", "Database design and relationships", "VS Code, Jira and Trello", "Figma, Lucidchart, StarUML and UML/ERD modeling", "TCP/IP, subnetting, routing and VirtualBox"],
+  "log": [
+    ["9e51b4d", "Currently building modern web applications with React, PHP and Laravel."],
+    ["74b3a2c", "Improving my skills in full-stack development and software architecture."],
+    ["5fd12c7", "Working on real-world projects involving authentication, APIs, databases and dashboards."],
+    ["38ad608", "Exploring cloud computing, networking and infrastructure."],
+    ["16c2fde", "Started my journey in IT infrastructure and digital development."]
+  ],
+  "featured": [
+    { "name": "industria", "title": "Industria", "description": "An industrial e-commerce platform with a React storefront and a Laravel backend.", "tags": ["Laravel", "React", "MySQL"] },
+    { "name": "projecte-industria", "title": "Industria", "description": "An industrial e-commerce platform with a React storefront and a Laravel backend.", "tags": ["Laravel", "React", "MySQL"], "group": "industria" },
+    { "name": "InService", "title": "InService", "description": "Book technicians and manage service requests in one place.", "tags": ["Service booking"] },
+    { "name": "linkUP", "title": "LinkUp", "description": "A social networking application built with Laravel and MySQL.", "tags": ["Laravel", "MySQL"] },
+    { "name": "HORA", "title": "HORA", "description": "A platform for reporting violence and promoting women's safety.", "tags": ["Reporting", "Safety"] },
+    { "name": "parmaciefefo", "title": "Pharma FEFO", "description": "Pharmacy inventory management with batch tracking and first-expiring, first-out stock rotation.", "tags": ["PHP", "MySQL", "FEFO"] }
+  ],
+  "earlierProjects": [
+    ["EduSync", "School management features for teachers: student records, grading, attendance and academic monitoring."],
+    ["Sport Quiz App", "React quiz with dynamic questions from a third-party REST API and interactive score tracking."]
+  ]
+}
