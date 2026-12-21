@@ -1,21 +1,17 @@
 {
   "status": "verified",
   "login": "Hamadellah",
-  "asOf": "2026-12-20",
-  "from": "2025-12-21",
+  "asOf": "2026-12-21",
+  "from": "2025-12-22",
   "metrics": {
-    "repositories": 57,
+    "repositories": 58,
     "stars": 0,
     "followers": 0,
-    "commits": 463,
+    "commits": 464,
     "pullRequests": 22,
     "issues": 0
   },
   "calendar": [
-    {
-      "date": "2025-12-21",
-      "count": 0
-    },
     {
       "date": "2025-12-22",
       "count": 0
@@ -1470,14 +1466,18 @@
     },
     {
       "date": "2026-12-20",
-      "count": 1
+      "count": 3
+    },
+    {
+      "date": "2026-12-21",
+      "count": 0
     }
   ],
   "languages": [
     {
       "name": "JavaScript",
       "color": "#f1e05a",
-      "bytes": 1835723
+      "bytes": 1890322
     },
     {
       "name": "PHP",
@@ -1490,14 +1490,14 @@
       "bytes": 277746
     },
     {
-      "name": "HTML",
-      "color": "#e34c26",
-      "bytes": 103133
-    },
-    {
       "name": "CSS",
       "color": "#663399",
-      "bytes": 95006
+      "bytes": 121709
+    },
+    {
+      "name": "HTML",
+      "color": "#e34c26",
+      "bytes": 103778
     },
     {
       "name": "TypeScript",
@@ -1863,6 +1863,16 @@
       "description": null,
       "stars": 0,
       "primaryLanguage": null
+    },
+    {
+      "name": "multi-agent-portfolio",
+      "url": "https://github.com/Hamadellah/multi-agent-portfolio",
+      "description": "An interactive full-stack developer portfolio assembled by twenty animated agents.",
+      "stars": 0,
+      "primaryLanguage": {
+        "name": "JavaScript",
+        "color": "#f1e05a"
+      }
     },
     {
       "name": "othmaneportfolio",
